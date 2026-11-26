@@ -4,8 +4,8 @@
 ### Pull requests I'm working on
 
 - [Nimbleway/webrouter#382](https://github.com/Nimbleway/webrouter/pull/382): fix(budget): name the members a budget skipped when the others failed
-- [OpenRLHF/OpenRLHF#1434](https://github.com/OpenRLHF/OpenRLHF/pull/1434): fix(ppo): give every rank the same number of rollout micro-batches (draft)
-- [verl-project/verl#8870](https://github.com/verl-project/verl/pull/8870): [rollout, tool] fix: resolve Kimi tool names that contain another tool's name (draft)
+- [OpenRLHF/OpenRLHF#1434](https://github.com/OpenRLHF/OpenRLHF/pull/1434): fix(ppo): give every rank the same number of rollout micro-batches
+- [verl-project/verl#8870](https://github.com/verl-project/verl/pull/8870): [rollout, tool] fix: resolve Kimi tool names that contain another tool's name
 
 ### Recently merged
 
