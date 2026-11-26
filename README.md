@@ -1,0 +1,18 @@
+## Hi, I am Sri
+
+<!-- oss:start -->
+### Pull requests I'm working on
+
+- [Nimbleway/webrouter#382](https://github.com/Nimbleway/webrouter/pull/382): fix(budget): name the members a budget skipped when the others failed
+
+### Recently merged
+
+- [Nimbleway/webrouter#376](https://github.com/Nimbleway/webrouter/pull/376): fix(plan): end a URL at typographic quotes and CJK punctuation, and find a markdown link's target
+- [Nimbleway/webrouter#378](https://github.com/Nimbleway/webrouter/pull/378): fix(mcp): fall back to the default when WEB_ROUTER_MCP_MAX_CHARS is zero or negative
+- [Nimbleway/webrouter#380](https://github.com/Nimbleway/webrouter/pull/380): fix(extract): match a retried page echoed under an IDNA host or percent-encoded path
+- [Nimbleway/webrouter#377](https://github.com/Nimbleway/webrouter/pull/377): fix(exa): keep the page status Exa reports for a failed URL
+- [Nimbleway/webrouter#379](https://github.com/Nimbleway/webrouter/pull/379): fix(dotenv): read a .env saved with a UTF-8 byte order mark
+- [bhargavchintam/tripwire#1](https://github.com/bhargavchintam/tripwire/pull/1): Sripadha: agents, detection brain, classify() seam (MVP measured)
+
+<sub>Updated 2026-11-26</sub>
+<!-- oss:end -->
