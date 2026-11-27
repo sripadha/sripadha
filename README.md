@@ -3,8 +3,10 @@
 <!-- oss:start -->
 ### Pull requests I'm working on
 
-- [verl-project/verl#8870](https://github.com/verl-project/verl/pull/8870): [rollout, tool] fix: resolve Kimi tool names that contain another tool's name
 - [Nimbleway/webrouter#382](https://github.com/Nimbleway/webrouter/pull/382): fix(budget): name the members a budget skipped when the others failed
+- [verl-project/verl#8870](https://github.com/verl-project/verl/pull/8870): [rollout, tool] fix: resolve Kimi tool names that contain another tool's name
+- [OpenRLHF/OpenRLHF#1445](https://github.com/OpenRLHF/OpenRLHF/pull/1445): fix(ppo): round dynamic rollout batches up to respect max_tokens_per_gpu
+- [OpenRLHF/OpenRLHF#1443](https://github.com/OpenRLHF/OpenRLHF/pull/1443): test: fix pytest collection error in test_group_norm_advantage
 
 ### Recently merged
 
