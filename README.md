@@ -5,6 +5,7 @@
 
 - [Nimbleway/webrouter#382](https://github.com/Nimbleway/webrouter/pull/382): fix(budget): name the members a budget skipped when the others failed
 - [verl-project/verl#8870](https://github.com/verl-project/verl/pull/8870): [rollout, tool] fix: resolve Kimi tool names that contain another tool's name
+- [ServiceNow/BrowserGym#436](https://github.com/ServiceNow/BrowserGym/pull/436): fix(core): clear page_history on reset and close (draft)
 - [OpenHands/OpenHands#20143](https://github.com/OpenHands/OpenHands/pull/20143): fix(settings): store the Getting Started checklist preference on the agent-server for local backends
 - [OpenRLHF/OpenRLHF#1445](https://github.com/OpenRLHF/OpenRLHF/pull/1445): fix(ppo): round dynamic rollout batches up to respect max_tokens_per_gpu
 - [OpenRLHF/OpenRLHF#1443](https://github.com/OpenRLHF/OpenRLHF/pull/1443): test: fix pytest collection error in test_group_norm_advantage
